@@ -39,6 +39,7 @@ figcaption{padding-top:9px;font-size:1rem;line-height:1.35}
 .vetements-texte{padding:var(--vide) var(--bord) var(--vide) clamp(28px,5vw,80px);align-self:center}
 .vetements-texte p{margin:22px 0 38px}
 .trois{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.trois img{aspect-ratio:1}
+.suite{margin-top:34px}
 .enseignes{display:grid;grid-template-columns:repeat(6,1fr);gap:26px 16px}
 .enseignes figure{grid-column:span 2}.enseignes img{aspect-ratio:4/3}
 .enseignes .large{grid-column:span 4}.enseignes .etroit img,.enseignes .large img{aspect-ratio:auto;height:clamp(260px,34vw,500px)}
